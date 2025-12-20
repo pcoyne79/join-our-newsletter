@@ -10,28 +10,42 @@
       type="image/x-icon"
       sizes="96x96"
     />
+    <meta
+      name="description"
+      content="The join our newsletter example from Dev Challenges"
+    />
     <title>Document</title>
   </head>
   <body>
-    <div class="design">
-      <img
-        src="./resources/logo.svg"
-        alt="company logo"
-        width="52"
-        height="52"
-      />
-      <h1>Join our newsletter</h1>
-      <p>
-        Keep up with our latest collections, exclusive deals, and special
-        offers! We introduce a new collection every week, so stay tuned to snag
-        the hottest items just for you.
-      </p>
-      <div class="buttonsBox">
-        <input type="email" value="Enter your email address" />
-        <br />
-        <input type="submit" value="Subscribe now" />
-        <p>Your email is 100% confidential and won't send you any spam.</p>
+    <main>
+      <div class="design">
+        <img
+          src="./resources/logo.svg"
+          alt="company logo"
+          width="52"
+          height="52"
+        />
+        <h1>Join our newsletter</h1>
+        <p>
+          Keep up with our latest collections, exclusive deals, and special
+          offers! We introduce a new collection every week, so stay tuned to
+          snag the hottest items just for you.
+        </p>
+        <div class="buttonsBox">
+          <input
+            type="email"
+            value="Enter your email address"
+            aria-label="email input"
+          />
+          <br />
+          <input
+            type="submit"
+            value="Subscribe now"
+            aria-label="subscribe now button"
+          />
+          <p>Your email is 100% confidential and won't send you any spam.</p>
+        </div>
       </div>
-    </div>
+    </main>
   </body>
 </html>
